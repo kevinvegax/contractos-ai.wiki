@@ -12,4 +12,6 @@ En caso de que hayas eliminado o modificado una variable de **Production** y el 
 
 # At the moment to use docker you have to specify the env file in vercel or you can also create a symlink
 
-`  docker compose --env-file .vercel/.env.development.local up`
+`docker compose --env-file .vercel/.env.development.local up`
+
+`docker compose --env-file .vercel/.env.development.local down -v`
